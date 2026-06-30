@@ -1,0 +1,3 @@
+Hello from Terraform!
+My randomly generated pet name is: present-foal
+This file was created automatically by 'terraform apply'.

@@ -1,0 +1,25 @@
+# Local .terraform directories (downloaded provider plugins/cache)
+**/.terraform/*
+
+# Terraform state files — can contain sensitive data, never commit these
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Variable files often contain secrets/account-specific values — don't commit real ones
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Ignore CLI config files
+.terraformrc
+terraform.rc
+
+# OS noise
+.DS_Store
+
+# NOTE: .terraform.lock.hcl is intentionally NOT ignored — commit it.
+# It pins exact provider versions so everyone on the repo gets the same build.
